@@ -294,7 +294,7 @@ All methods omit common logic inherited from parent classes, focusing only on su
 
 ~~(Translated by DeepSeek-r1; I'm just too lazy to do it myself)~~
 
-(In case of any discrepancies, the Simplified Chinese version shall take precedence.)
+(In case of any discrepancies, the Simplified Chinese (简体中文) version shall take precedence.)
 
 Recommended to read alongside the actual code implementation.
 
