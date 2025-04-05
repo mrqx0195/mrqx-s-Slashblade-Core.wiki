@@ -11,6 +11,8 @@
 ---
 ### BladeChangeSpecialEffectEvent
 
+当拔刀剑在刀挂台上改变SE时触发
+
 #### public ResourceLocation getSEKey()
 - 返回：当前特殊效果的资源标识
 
@@ -35,6 +37,8 @@
 ---
 ### BladeChangeSpecialAttackEvent
 
+当拔刀剑在刀挂台上改变SA时触发
+
 #### public ResourceLocation getSAKey()
 - 返回：当前特殊攻击的资源标识
 
@@ -58,6 +62,8 @@
 
 ---
 ### PreCopySpecialEffectFromBladeEvent
+
+当拔刀剑在刀挂台上复制SE时，在复制操作正式执行之前触发。
 
 #### public ResourceLocation getSEKey()
 - 返回：要复制的特殊效果标识
@@ -101,6 +107,8 @@
 ---
 ### CopySpecialEffectFromBladeEvent
 
+当拔刀剑在刀挂台上复制SE时，在复制操作正式执行之后触发。
+
 #### public ResourceLocation getSEKey()
 - 返回：已复制的特殊效果标识
 
@@ -127,6 +135,8 @@
 ---
 ### PreCopySpecialAttackFromBladeEvent
 
+当拔刀剑在刀挂台上复制SA时，在复制操作正式执行之前触发。
+
 #### public ResourceLocation getSAKey()
 - 返回：要复制的特殊攻击标识
 
@@ -151,6 +161,8 @@
 ---
 ### CopySpecialAttackFromBladeEvent
 
+当拔刀剑在刀挂台上复制SA时，在复制操作正式执行之后触发。
+
 #### public ResourceLocation getSAKey()
 - 返回：已复制的特殊攻击标识
 
@@ -168,6 +180,8 @@
 
 ---
 ### ProudSoulEnchantmentEvent
+
+当拔刀剑在刀挂台上附魔时触发。
 
 #### public Enchantment getEnchantment()
 - 返回：目标附魔类型
@@ -219,6 +233,8 @@
 ---
 ### RefineProgressEvent
 
+当拔刀剑在铁砧上进行精炼时，在精炼过程中触发。
+
 #### public int getMaterialCost()
 获取当前材料消耗
 - 返回：当前材料消耗
@@ -256,6 +272,9 @@
 
 ---
 ### RefineSettlementEvent
+
+当拔刀剑在铁砧上进行精炼时，在精炼结算时触发。
+
 #### public int getMaterialCost()
 获取最终材料消耗
 - 返回：最终材料消耗
