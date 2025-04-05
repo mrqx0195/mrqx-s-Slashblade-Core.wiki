@@ -1,5 +1,7 @@
 # 简体中文
 
+简体中文 | [English](https://github.com/mrqx0195/mrqx-s-Slashblade-Core/wiki/Events#english)
+
 所有方法均省略了继承自父类的通用逻辑，仅保留子类特有的公开方法。
 
 ~~（由DeepSeek-r1书写，我实在懒得写了）~~
@@ -285,6 +287,8 @@
 获取原始铁砧事件对象
 
 # English
+
+[简体中文](https://github.com/mrqx0195/mrqx-s-Slashblade-Core/wiki/Events#简体中文) | English
 
 All methods omit common logic inherited from parent classes, focusing only on subclass-specific public methods.
 
